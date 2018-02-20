@@ -1,8 +1,8 @@
 ![BDD](https://media.licdn.com/media/p/2/005/0af/151/3d69e53.png)
 
-# **Behavior-driven design** is a software development pattern that simplifies implementing user stories in an agile environment. In software engineering, Behavior-driven development introduced an advancement to test-driven development in which it decouples unit testing from implementation and makes writing unit tests more agile. But although the domain-driven design is breaking the gap between the business domain and the technologies used in the implementation, it lacks a strong link to user stories in an agile environment. This is the problem which behavior-driven design came to solve. The propose of behavior-driven design is to translate a user story into an implementation just during reading it. Besides, that testing a business behaviour unit is so meaningful to the business space so more agile as aimed by behavior-driven development. The simplicity of implementation using behavior-driven design shows up when using a software framework that implements it.
+**Behavior-driven design** is a software development pattern that simplifies implementing user stories in an agile environment. In software engineering, Behavior-driven development introduced an advancement to test-driven development in which it decouples unit testing from implementation and makes writing unit tests more agile. But although the domain-driven design is breaking the gap between the business domain and the technologies used in the implementation, it lacks a strong link to user stories in an agile environment. This is the problem which behavior-driven design came to solve. The propose of behavior-driven design is to translate a user story into an implementation just during reading it. Besides, that testing a business behaviour unit is so meaningful to the business space so more agile as aimed by behavior-driven development. The simplicity of implementation using behavior-driven design shows up when using a software framework that implements it.
 
-# **Definitions**
+### Definitions
 
 **Role**: An object that holds the behaviours of a user role and it can be queried for them.
 
