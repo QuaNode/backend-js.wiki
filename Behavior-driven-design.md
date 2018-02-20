@@ -22,7 +22,7 @@ Failure Condition: A condition provided to the controller when the output of a b
 
 **Cancel Object**: An object obtained once a controller started executing a behaviour to have the ability to cancel it later.
 
-**Relation to other patterns**
+### Relation to other patterns
 
 **Domain-driven design**: Behaviour-driven design can be implemented as a layer on top of an implementation of domain-driven design but not dependant on it.
 
