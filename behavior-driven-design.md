@@ -4,7 +4,7 @@
 
 ### Definitions
 
-**Role**: An object that holds the behaviors of a user role and it can be queried for them.
+**Role**: A middleware that handles authorization and represents multiple behaviors.
 
 **Behavior**: An object that represents a piece of the logic behind a user story in an agile environment. All behaviors have the same interface through which a behavior can obtain inputs and deliver outputs. A behavior can be self-executed or executed by a controller. The behavior knows which repository it operates on.
 
