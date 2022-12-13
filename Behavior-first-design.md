@@ -4,7 +4,7 @@
 
 ### Introduction
 
-In software engineering, Behavior-driven development - BDD - introduced an advancement to test-driven development in which it decouples unit testing from implementation and makes writing unit tests more agile. But although the domain-driven design is breaking the gap between the business domain and the technologies used in the implementation, it lacks a solid link to user stories in an agile environment or organizational and customer behaviors in general. This is the problem that behavior-first design came to solve. The purpose of behavior-first design is to translate a user story into an implementation seamlessly. Besides, that testing a business behavior unit is so meaningful to the business space so more agile as aimed at behavior-first development. The simplicity of implementation using behavior-first design shows up when using a software framework that implements it [check here](https://github.com/QuaNode/behaviours-js).
+In software engineering, Behavior-driven development - BDD - introduced an advancement to test-driven development in which it decouples unit testing from implementation and makes writing unit tests more agile. But although the domain-driven design is breaking the gap between the business domain and the technologies used in the implementation, it lacks a solid link to user stories in an agile environment or to the organizational and customer behaviors in general. This is the problem that behavior-first design came to solve. The purpose of behavior-first design is to translate a user story into an implementation seamlessly. Besides, that testing a business behavior unit is so meaningful to the business space so more agile as aimed at behavior-first development. The simplicity of implementation using behavior-first design shows up when using a software framework that implements it [check here](https://github.com/QuaNode/behaviours-js).
 
 ### Definitions
 
@@ -24,13 +24,13 @@ In software engineering, Behavior-driven development - BDD - introduced an advan
 
 **Failure Condition**: A condition provided to the controller when the output of a behavior is being delivered to indicate the behavior's failure or success so the controller can manage the dependency chain.
 
-**Cancel Object**: An object obtained once a controller started executing a behavior to have the ability to cancel it later.
+**Cancel Object**: An object obtained once a controller starts executing a behavior to have the ability to cancel it later.
 
 ### Relation to other patterns
 
 **Domain-driven design**: Behavior-first design can be implemented as a layer on top of an implementation of domain-driven design but is not dependent on it.
 
-**Command pattern**: Behavior-first design inherits some ideas from the command pattern but is different in the solid projection of the user stories in an agile environment and the try to simplify the other side of behavior-first development.
+**Command pattern**: Behavior-first design inherits some ideas from the command pattern but is different in the solid projection of the user stories in an agile environment and tries to simplify the other side of behavior-first development.
 
 **Middleware**: Middleware is a concept that can be implemented on different levels of software. The behavior-first design uses it in a simple way to inject cross-functionality into behaviors.
 
