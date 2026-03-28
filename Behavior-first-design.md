@@ -155,5 +155,5 @@ This supports:
 
 ## Read More
 
-- [Quanode Blog:](https://medium.com/connected-things) 
-- [Newsletter:](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7084576397611941888)
+- [Quanode Blog](https://medium.com/connected-things) 
+- [Newsletter](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7084576397611941888)
